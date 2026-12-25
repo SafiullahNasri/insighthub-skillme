@@ -1,10 +1,4 @@
 pandas
-numpy
-matplotlib
 seaborn
+matplotlib
 jupyter
-
-
-
-
-
